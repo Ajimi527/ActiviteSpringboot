@@ -1,0 +1,42 @@
+# Project-specific
+HELP.md
+
+# Maven build output
+target/
+build/
+*.log
+
+# Maven wrapper
+.mvn/
+.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# Eclipse / STS
+.apt_generated/
+.classpath
+.factorypath
+.project
+.settings/
+.springBeans/
+.sts4-cache/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Ignore build folders inside source (redundant overrides removed)
